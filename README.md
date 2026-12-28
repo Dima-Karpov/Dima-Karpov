@@ -21,6 +21,22 @@
     <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
     <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   </p>
+  <p>
+    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+    <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
+    <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+    <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+    <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
+    <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
+    <img src="https://img.shields.io/badge/gRPC-244c5a?style=for-the-badge" alt="gRPC" />
+    <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+    <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI" />
+    <img src="https://img.shields.io/badge/C4-0A66C2?style=for-the-badge" alt="C4" />
+    <img src="https://img.shields.io/badge/ADR-6F42C1?style=for-the-badge" alt="ADR" />
+  </p>
 </div>
 
 ## About
@@ -36,14 +52,17 @@ Commercial code stays in private company repositories. This GitHub shows CV, lea
 
 ## Stack
 
+Work stack at Artox Lab, plus tools from the Software Architecture course and earlier backend practice.
+
 | Area | Technologies |
 | --- | --- |
-| **Backend** | Go, Fiber, GORM, REST / OpenAPI, JWT, gRPC |
+| **Backend** | Go, Fiber, GORM, REST / OpenAPI (Swagger), JWT, gRPC, API Gateway |
 | **Frontend** | React, TypeScript, Next.js, Redux Toolkit, Axios, WebSocket, MUI |
-| **Data & async** | PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, Watermill |
-| **Ops** | Docker, Compose, GitLab CI/CD, Kubernetes basics, Sentry, OpenTelemetry |
-| **Architecture** | microservices, service boundaries, idempotency, retries / timeouts, C4, ADR |
-| **Quality** | Jest, Cypress, React Testing Library, Storybook, Godog |
+| **Data** | MariaDB, MySQL, PostgreSQL, MongoDB, Redis, Manticore Search |
+| **Async** | RabbitMQ, Watermill; Kafka in architecture coursework |
+| **Ops** | Docker, Docker Compose, GitLab CI/CD, Kubernetes, Sentry, OpenTelemetry, Prometheus |
+| **Architecture** | microservices, service boundaries, idempotency, retries / timeouts, C4, ADR, FURPS+, PlantUML |
+| **Quality** | Jest, Cypress, React Testing Library, Storybook, Godog, ESLint, Prettier |
 
 ## Now learning: Software Architecture
 
@@ -51,9 +70,11 @@ Yandex Practicum, course **«Архитектор ПО»**. Focus: C4, ADR, FURP
 
 | Sprint | Repo | What it shows |
 | --- | --- | --- |
+| 2 | [architecture-pro-cinemaabyss](https://github.com/Dima-Karpov/architecture-pro-cinemaabyss) | Strangler Fig, API Gateway, Kafka, Kubernetes, Helm |
 | 3 | [architecture-pro-standart](https://github.com/Dima-Karpov/architecture-pro-standart) | IT landscape, FURPS+, ADR, C4 for a bank digital transformation |
+| 4 | [architecture-pro-black_friday](https://github.com/Dima-Karpov/architecture-pro-black_friday) | MongoDB sharding, replication, Redis cache |
 | 5 | [architecture-pro-propdevelopment](https://github.com/Dima-Karpov/architecture-pro-propdevelopment) | Security audit, RBAC, NetworkPolicy, Gatekeeper in Kubernetes |
-| 6 | [architecture-pro-alexandrite](https://github.com/Dima-Karpov/architecture-pro-alexandrite) | Monitoring, tracing, logging, caching |
+| 6 | [architecture-pro-alexandrite](https://github.com/Dima-Karpov/architecture-pro-alexandrite) | Monitoring, tracing, logging, caching, OpenTelemetry |
 | 7 | [architecture-pro-quantumforge](https://github.com/Dima-Karpov/architecture-pro-quantumforge) | RAG bot: LangChain, FAISS, Ollama, Telegram |
 
 Also on the path: Go practice in [Basics-Go](https://github.com/Dima-Karpov/Basics-Go) after Skillfactory backend course, plus earlier frontend projects.
