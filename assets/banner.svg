@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Dzmitry Karpau — Fullstack Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#122033"/>
+      <stop offset="100%" stop-color="#0b3a5b"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00ADD8"/>
+      <stop offset="50%" stop-color="#61DAFB"/>
+      <stop offset="100%" stop-color="#3178C6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <circle cx="1040" cy="40" r="120" fill="#1f6feb" opacity="0.18"/>
+  <circle cx="140" cy="250" r="90" fill="#00ADD8" opacity="0.12"/>
+  <text x="72" y="108" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Hello, I am</text>
+  <text x="72" y="168" fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700">Dzmitry Karpau</text>
+  <text x="72" y="214" fill="#c9d1d9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26">Fullstack Engineer  ·  Go  ·  React  ·  TypeScript</text>
+  <rect x="72" y="236" width="280" height="6" rx="3" fill="url(#line)"/>
+</svg>
